@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+.DS_Store
+.vscode
+.venv
+.git
+.gitignore
+client/node_modules
+server/node_modules
+client/dist
+**/dist
+*.log
+FinSight_Complete_Project_Report.md
+FinSight_Project_Report.docx
+FinSight_Project_Report.pdf
